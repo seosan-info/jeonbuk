@@ -1,7 +1,7 @@
 {
   "name": "전북 통합 생활정보",
   "short_name": "전북 통합생활",
-  "description": "전주·익산·군산 3개 생활권 생활정보를 한 곳에서.",
+  "description": "전주·익산·군산·완주·정읍·김제 6개 시군 생활정보를 한 곳에서.",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
@@ -10,8 +10,23 @@
   "background_color": "#f5f6f2",
   "theme_color": "#1f6b52",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
