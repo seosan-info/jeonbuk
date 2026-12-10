@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>전북 통합 생활정보 | 전주·익산·군산·완주·정읍·김제·진안·무주 7개 시군</title>
-<meta name="description" content="전북 7개 시군을 한눈에. 전주·익산·군산·완주·정읍·김제·진안·무주의 병의원·약국·마트·놀이터·아이 나들이·축제·버스노선 정보를 지역별 사이트에서 골라 보세요.">
+<title>전북 통합 생활정보 | 전주·익산·군산·완주·정읍·김제·진안·무주 8개 시군</title>
+<meta name="description" content="전북 8개 시군을 한눈에. 전주·익산·군산·완주·정읍·김제·진안·무주의 병의원·약국·마트·놀이터·아이 나들이·축제·버스노선 정보를 지역별 사이트에서 골라 보세요.">
 <meta name="theme-color" content="#1f6b52">
 <meta property="og:type" content="website">
 <meta property="og:title" content="전북 통합 생활정보 — 전주·익산·군산·완주·정읍·김제·진안·무주 한눈에">
@@ -160,7 +160,7 @@ img{max-width:100%}
 .hero-install:focus-visible{outline:3px solid rgba(255,255,255,.85);outline-offset:2px}
 
 /* ── 지역 선택 (지역명 + 좌측 액센트·우측 화살표, 한 화면 그리드) ─────────
-   · 2026-12-08 완주·정읍·김제 3곳, 2026-12-10 진안·무주를 더해 7개 시군.
+   · 2026-12-08 완주·정읍·김제 3곳, 2026-12-10 진안·무주를 더해 7개 사이트·8개 시군.
    · 앞의 세 곳(전주 → 익산 → 군산)은 도시 규모 순, 뒤에 새로 연 3곳을 붙였다.
    · 카드 표면은 순백 대신 아주 은은한 상하 그라데이션 + 지역색 미세한 빛.
    · 좌측 얇은 액센트 바 · 우측 둥근 → 배지로 '누르면 이동' 느낌을 준다. */
@@ -213,7 +213,7 @@ main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bo
   .card,.card::before,.card .ar{transition:none}
 }
 
-/* 홀수(7곳)일 때 마지막 카드는 모바일 2열에서 한 줄을 다 쓴다.
+/* 홀수(7장)일 때 마지막 카드는 모바일 2열에서 한 줄을 다 쓴다.
    나중에 홀수로 늘어나면 모바일에서는 마지막 한 장만 가운데 한 칸 폭으로 두고,
    태블릿·PC에서는 세 칸이 한 줄을 나란히 채운다. */
 .regions li:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}
@@ -254,7 +254,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   .hero-install{padding:5px 8px;font-size:11px}
 }
 
-/* 태블릿·PC: 3열 세 줄 (지역이 전주·익산·군산·완주·정읍·김제·진안·무주 일곱 곳) */
+/* 태블릿·PC: 3열 세 줄 (카드 7장 — 전주·익산·군산·완주·정읍·김제·진안·무주 8개 시군) */
 @media(min-width:600px){
   :root{--row-h:clamp(60px,8.2vh,68px)}
   .regions{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -275,7 +275,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   .footnote{margin-top:16px}
 }
 /* PC에서도 지역 버튼은 히어로 바로 아래에 붙여 둔다.
-   (지역 허브는 카드가 많아 화면 가운데에 두지만, 전북은 6장이라 위쪽에 모아야 깔끔하다) */
+   (지역 허브는 카드가 많아 화면 가운데에 두지만, 전북은 7장이라 위쪽에 모아야 깔끔하다) */
 @media(min-width:900px){
   main{padding-top:18px}
 }
@@ -347,7 +347,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
 
 <footer>
   <div class="fw">
-    <span class="fl"><span class="fdot"></span>전북 통합 생활정보 · 지역 7곳 · 네이버지도·카카오맵 교차확인</span>
+    <span class="fl"><span class="fdot"></span>전북 통합 생활정보 · 8개 시군 · 네이버지도·카카오맵 교차확인</span>
     <span class="fright"><a href="#top" id="totop">맨 위로</a></span>
     <p class="fguide"><a href="./guide/">전체 목록 보기 →</a></p>
     <p class="fnote">상단 할인정보 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
