@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>전북 통합 생활정보 | 전주·익산·군산·완주·정읍·김제 6개 시군</title>
-<meta name="description" content="전북 6개 시군을 한눈에. 전주·익산·군산·완주·정읍·김제의 병의원·약국·마트·놀이터·아이 나들이·축제·버스노선 정보를 지역별 사이트에서 골라 보세요.">
+<title>전북 통합 생활정보 | 전주·익산·군산·완주·정읍·김제·진안·무주 7개 시군</title>
+<meta name="description" content="전북 7개 시군을 한눈에. 전주·익산·군산·완주·정읍·김제·진안·무주의 병의원·약국·마트·놀이터·아이 나들이·축제·버스노선 정보를 지역별 사이트에서 골라 보세요.">
 <meta name="theme-color" content="#1f6b52">
 <meta property="og:type" content="website">
-<meta property="og:title" content="전북 통합 생활정보 — 전주·익산·군산·완주·정읍·김제 한눈에">
-<meta property="og:description" content="전주·익산·군산·완주·정읍·김제. 사는 동네 생활정보를 한 곳에서 골라 보세요. 병의원·약국부터 마트·놀이터·축제·버스노선표까지.">
+<meta property="og:title" content="전북 통합 생활정보 — 전주·익산·군산·완주·정읍·김제·진안·무주 한눈에">
+<meta property="og:description" content="전주·익산·군산·완주·정읍·김제·진안·무주. 사는 동네 생활정보를 한 곳에서 골라 보세요. 병의원·약국부터 마트·놀이터·축제·버스노선표까지.">
 <meta property="og:url" content="https://seosan-info.github.io/jeonbuk/">
 <meta property="og:site_name" content="전북 통합 생활정보">
 <meta property="og:image" content="https://seosan-info.github.io/jeonbuk/og.jpg">
@@ -20,8 +20,8 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="https://seosan-info.github.io/jeonbuk/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="전북 통합 생활정보 — 전주·익산·군산·완주·정읍·김제 한눈에">
-<meta name="twitter:description" content="전주·익산·군산·완주·정읍·김제 생활정보를 한 곳에서.">
+<meta name="twitter:title" content="전북 통합 생활정보 — 전주·익산·군산·완주·정읍·김제·진안·무주 한눈에">
+<meta name="twitter:description" content="전주·익산·군산·완주·정읍·김제·진안·무주 생활정보를 한 곳에서.">
 <meta name="twitter:image" content="https://seosan-info.github.io/jeonbuk/og.jpg">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -160,7 +160,7 @@ img{max-width:100%}
 .hero-install:focus-visible{outline:3px solid rgba(255,255,255,.85);outline-offset:2px}
 
 /* ── 지역 선택 (지역명 + 좌측 액센트·우측 화살표, 한 화면 그리드) ─────────
-   · 2026-12-08 완주·정읍·김제 3곳을 더해 6개 시군.
+   · 2026-12-08 완주·정읍·김제 3곳, 2026-12-10 진안·무주를 더해 7개 시군.
    · 앞의 세 곳(전주 → 익산 → 군산)은 도시 규모 순, 뒤에 새로 연 3곳을 붙였다.
    · 카드 표면은 순백 대신 아주 은은한 상하 그라데이션 + 지역색 미세한 빛.
    · 좌측 얇은 액센트 바 · 우측 둥근 → 배지로 '누르면 이동' 느낌을 준다. */
@@ -198,6 +198,7 @@ main{flex:1 0 auto;display:flex;flex-direction:column;padding-top:8px;padding-bo
 .card[data-r="wanju"]{--c:#2b7a5f;--cb:rgba(43,122,95,.13);--ct:rgba(43,122,95,.055)}
 .card[data-r="jeongeup"]{--c:#b0562c;--cb:rgba(176,86,44,.13);--ct:rgba(176,86,44,.055)}
 .card[data-r="gimje"]{--c:#6f7a24;--cb:rgba(111,122,36,.14);--ct:rgba(111,122,36,.06)}
+.card[data-r="jinan-muju"]{--c:#3f6b52;--cb:rgba(63,107,82,.14);--ct:rgba(63,107,82,.06)}
 .card:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .card:active{transform:translateY(0) scale(.98);
   box-shadow:0 1px 2px rgba(21,94,54,.07)}
@@ -252,7 +253,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
   .hero-install{padding:5px 8px;font-size:11px}
 }
 
-/* 태블릿·PC: 3열 두 줄 (지역이 전주·익산·군산·완주·정읍·김제 여섯 곳) */
+/* 태블릿·PC: 3열 세 줄 (지역이 전주·익산·군산·완주·정읍·김제·진안·무주 일곱 곳) */
 @media(min-width:600px){
   :root{--row-h:clamp(60px,8.2vh,68px)}
   .regions{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -319,7 +320,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
         <h1><span class="mark">전북 통합 생활정보</span></h1>
         <button class="install hero-install" id="installBtn" type="button" aria-label="홈 화면에 추가"><span class="hi-ic" aria-hidden="true">📲</span><span class="hi-tx">홈 화면 추가</span><span class="hi-st" aria-hidden="true">설치</span></button>
       </div>
-      <p class="sub">전주·익산·군산부터 완주·정읍·김제까지, 사는 동네 생활정보를 한눈에 골라 보세요.</p>
+      <p class="sub">전주·익산·군산부터 완주·정읍·김제·진안·무주까지, 사는 동네 생활정보를 한눈에 골라 보세요.</p>
     </div>
   </div>
 </header>
@@ -333,6 +334,7 @@ footer .fnote{flex:1 1 100%;margin:6px 0 0;font-size:11px;line-height:1.5;color:
       <li><a class="card" data-r="wanju" href="https://seosan-info.github.io/wanju/"><b>완주군</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="jeongeup" href="https://seosan-info.github.io/jeongeup/"><b>정읍시</b><span class="ar" aria-hidden="true"></span></a></li>
       <li><a class="card" data-r="gimje" href="https://seosan-info.github.io/gimje/"><b>김제시</b><span class="ar" aria-hidden="true"></span></a></li>
+      <li><a class="card" data-r="jinan-muju" href="https://seosan-info.github.io/jinan-muju/"><b>진안·무주</b><span class="ar" aria-hidden="true"></span></a></li>
     </ul>
 
     <div class="footnote">
